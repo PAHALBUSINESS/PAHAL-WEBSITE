@@ -598,3 +598,42 @@
 
 </body>
 </html>
+
+
+/* PAHAL LOGO BADGE SIZE + ALIGNMENT */
+header .logo {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    margin: 0;
+}
+header .logo-badge {
+    width: 64px;
+    height: 64px;
+    flex: 0 0 64px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
+    margin: 0;
+    overflow: hidden;
+    border: 2px solid #D4AF37;
+    border-radius: 50%;
+    background: #050505;
+}
+header .logo-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+@media (max-width: 700px) {
+    header .logo-badge {
+        width: 56px;
+        height: 56px;
+        flex-basis: 56px;
+    }
+}
