@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <circle cx="64" cy="64" r="59" fill="#050505" stroke="#D4AF37" stroke-width="5"/>
-  <path d="M43 99V29h29c19 0 30 10 30 26S91 81 72 81H58v18H43zm15-31h13c10 0 16-4 16-13s-6-13-16-13H58v26z" fill="#E4BD4D"/>
-  <path d="M48 103h32" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF0A6"/>
+      <stop offset="0.48" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#A87916"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="#050505"/>
+  <circle cx="64" cy="64" r="57" fill="none" stroke="url(#gold)" stroke-width="6"/>
+  <text x="64" y="91" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="91" font-weight="bold" fill="url(#gold)">P</text>
 </svg>
