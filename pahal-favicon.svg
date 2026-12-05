@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
 <defs>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#FFF3B0"/><stop offset=".32" stop-color="#F5D45C"/><stop offset=".7" stop-color="#D99B12"/><stop offset="1" stop-color="#FFF0A0"/>
- </linearGradient>
- <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
-  <stop stop-color="#FFF5C6"/><stop offset=".5" stop-color="#E4AE21"/><stop offset="1" stop-color="#A96F08"/>
- </linearGradient>
+ <radialGradient id="bg"><stop offset="0" stop-color="#17120A"/><stop offset=".72" stop-color="#050505"/><stop offset="1" stop-color="#000"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF8C8"/><stop offset=".2" stop-color="#F9D96A"/><stop offset=".48" stop-color="#C8870D"/><stop offset=".72" stop-color="#FFF0A0"/><stop offset="1" stop-color="#A96608"/></linearGradient>
+ <linearGradient id="gold2" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#A96A08"/><stop offset=".45" stop-color="#FFE98A"/><stop offset="1" stop-color="#C8870D"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<circle cx="64" cy="64" r="63" fill="#020202"/>
-<circle cx="64" cy="64" r="60" fill="none" stroke="url(#gold)" stroke-width="4"/>
-<!-- sculpted PAHAL-style P monogram -->
-<path d="M39 101V27h33c19 0 31 10 31 27 0 15-11 25-29 28L58 84v17H39zm19-34 14-3c8-2 12-6 12-11 0-6-5-9-13-9H58v23z" fill="url(#shade)"/>
-<!-- flowing gold ribbon through the P -->
-<path d="M42 82c14-15 31-18 49-26 8-4 12-9 13-16-2 17-10 26-25 33-14 7-26 10-37 23-5 6-8 12-9 19 0-14 2-24 9-33z" fill="url(#gold)"/>
-<path d="M48 81c16-12 30-15 46-23" fill="none" stroke="#FFF1A5" stroke-width="1.4" opacity=".9"/>
+<circle cx="64" cy="64" r="63" fill="url(#bg)"/>
+<circle cx="64" cy="64" r="59.5" fill="none" stroke="#9D650B" stroke-width="1.5"/>
+<circle cx="64" cy="64" r="56.5" fill="none" stroke="url(#gold)" stroke-width="2.8" filter="url(#glow)"/>
+<path d="M39 101V27h32c20 0 32 10 32 27 0 15-11 25-29 29L58 86v15H39zm19-34 13-3c9-2 14-6 14-12 0-7-5-10-14-10H58v25z" fill="url(#gold)" stroke="#FBE69A" stroke-width=".6"/>
+<path d="M42 82c13-13 29-18 46-25 9-4 14-10 15-18-1 18-10 28-26 36-14 7-25 11-35 24-5 6-8 12-9 19 0-15 2-26 9-36z" fill="url(#gold2)" stroke="#FCE9A1" stroke-width=".45"/>
+<path d="M48 81c15-11 29-15 44-22" fill="none" stroke="#FFF8D2" stroke-width="1.2" opacity=".9"/>
+<path d="M25 20l2.2 5.8L33 28l-5.8 2.2L25 36l-2.2-5.8L17 28l5.8-2.2z" fill="#FFF0A0" opacity=".9"/>
+<circle cx="101" cy="99" r="1.8" fill="#FFF0A0"/>
 </svg>
