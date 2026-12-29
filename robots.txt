@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pahalbusiness.github.io/PAHAL-WEBSITE/sitemap.xml
+Sitemap: https://pahalbusiness.github.io/PAHAL-WEBSITE/sitemap-pahal.xml
 
